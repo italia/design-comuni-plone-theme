@@ -41,6 +41,10 @@
 - ...
  -->
 
+## Versione 12.18.1 (03/12/2026)
+
+- Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
 ## Versione 12.17.1 (19/11/2026)
 
 ### Fix
