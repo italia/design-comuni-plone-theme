@@ -1,5 +1,17 @@
 # Changelog
 
+## [12.18.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.0...v12.18.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* megamenu styles ([c4b2d2e](https://github.com/RedTurtle/design-comuni-plone-theme/commit/c4b2d2ee31e78824720861ae51c52c372f376b9e))
+
+
+### Maintenance
+
+* preparing release 12.18.1 ([4d00031](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4d000314dd0db67827990d77a71c0149a99ef6ea))
+
 ## [12.18.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.17.1...v12.18.0) (2026-11-26)
 
 
