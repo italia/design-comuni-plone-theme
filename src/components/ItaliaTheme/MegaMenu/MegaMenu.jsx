@@ -303,8 +303,7 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
                   className="bordered megamenu-link-list"
                   aria-label={item.title ?? ''}
                   style={{
-                    gridTemplateColumns: `repeat(${max_cols}, minmax(0, 1fr))`,
-                    gridTemplateRows: `repeat(${megamenuRows}, auto)`,
+                    columnCount: max_cols,
                   }}
                 >
                   {childrenGroups.map((group, colIndex) =>
@@ -313,7 +312,6 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
                         <li
                           key={child['@id'] + colIndex + '_' + idx}
                           className={cx({ 'column-start': idx === 0 })}
-                          style={{ gridColumn: colIndex + 1, gridRow: idx + 1 }}
                         >
                           {child.showAsHeader ? (
                             <h3

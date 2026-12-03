@@ -34,14 +34,14 @@
   }
 
   .dropdown-menu {
-
     .link-list-wrapper {
       .link-list {
         &.megamenu-link-list {
+          @media (max-width: #{map-get($grid-breakpoints, lg)}) {
+            column-count: unset !important;
+          }
           @media (min-width: #{map-get($grid-breakpoints, lg)}) {
-            display: grid;
-            column-gap: $grid-gutter-width;
-            grid-auto-flow: column;
+            gap: 1rem;
           }
         }
 
