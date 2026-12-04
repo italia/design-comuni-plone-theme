@@ -43,6 +43,10 @@
           @media (min-width: #{map-get($grid-breakpoints, lg)}) {
             gap: 1rem;
           }
+
+          li {
+            break-inside: avoid;
+          }
         }
 
         &.bordered {
