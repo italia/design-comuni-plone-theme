@@ -46,6 +46,11 @@
 
           li {
             break-inside: avoid;
+            
+            &:has(h3.list-item) {
+              break-after: avoid;
+              page-break-after: avoid;
+            }
           }
         }
 
