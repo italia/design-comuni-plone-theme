@@ -41,6 +41,10 @@
 - ...
  -->
 
+## Versione x.x.x (xx/xx/xxxx)
+
+- aggiunta una proprietà nel pannello di controllo del Sito, per nascondere il titolo del sito anche nel footer.
+
 ## Versione 12.18.1 (03/12/2026)
 
 - Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_
