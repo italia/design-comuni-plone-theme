@@ -45,11 +45,59 @@
           }
 
           li {
-            break-inside: avoid;
-            
-            &:has(h3.list-item) {
-              break-after: avoid;
-              page-break-after: avoid;
+            // &:has(h3.list-item) {
+            //   break-after: avoid;
+            //   page-break-after: avoid;
+            // }
+            &:not(.menu-section) {
+              break-inside: avoid;
+              page-break-inside: avoid;
+            }
+
+            &.menu-section {
+              display: flex;
+              flex-direction: column;
+              // In Firefox, un flex-container in colonna PUÒ spezzarsi tra le colonne,
+              // ma Gecko cerca di non spezzare mai subito dopo il primo flex-item (l'h3)
+              // se l'h3 ha margin-bottom: 0 e il gap è gestito dal padding dell'ul!
+              gap: 0;
+
+              @media (min-width: #{map-get($grid-breakpoints, lg)}) {
+                margin-bottom: 2rem;
+              }
+
+              &:hover,
+              &:active {
+                background-color: transparent;
+              }
+
+              > h3 {
+                border-bottom: 1px solid rgba($link-color, 0.2);
+                margin-bottom: 0;
+                break-after: avoid;
+                line-height: 2.5em;
+
+                &:has(a:hover),
+                &:has(a:active) {
+                  background-color: rgba($link-color, 0.06);
+                }
+
+                a{display: block; line-height: 2.1rem;}
+              }
+
+              > ul {
+                display: block; // Deve restare block (non flex) per potersi spezzare tra le colonne
+                padding-top: 0;
+                margin-top: 0;
+
+                > li {
+                  break-inside: avoid;
+
+                  &:last-child {
+                    border-bottom: none;
+                  }
+                }
+              }
             }
           }
         }
@@ -73,7 +121,6 @@
               display: block;
               padding: 0;
               margin: 0;
-              margin-bottom: 5px !important;
 
               a {
                 display: inline;
@@ -90,13 +137,13 @@
                 margin-top: 2em !important;
               }
             }
-            @media (min-width: #{map-get($grid-breakpoints, lg)}) {
-              &:not(:first-of-type):not(.column-start) {
-                h3 {
-                  margin-top: 2em !important;
-                }
-              }
-            }
+            // @media (min-width: #{map-get($grid-breakpoints, lg)}) {
+            //   &:not(:first-of-type):not(.column-start) {
+            //     h3 {
+            //       margin-top: 2em !important;
+            //     }
+            //   }
+            // }
           }
         }
       }
