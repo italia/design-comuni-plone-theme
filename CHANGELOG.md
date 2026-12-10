@@ -1,5 +1,24 @@
 # Changelog
 
+## [12.19.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.1...v12.19.0) (2026-12-10)
+
+
+### Features
+
+* added prop to hide title in footer ([a7c0bda](https://github.com/RedTurtle/design-comuni-plone-theme/commit/a7c0bda95dbe5045b8d871cc444119ca38c703de))
+
+
+### Bug Fixes
+
+* column break in megamenu ([4aa1e21](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4aa1e2131d2f780a84202c73a7657d9a8f56f356))
+* megamenu a11y for firefox too ([08fa064](https://github.com/RedTurtle/design-comuni-plone-theme/commit/08fa0641348590c91a1f40502fd331cdf1c17320))
+* megamenu items lineheight and brak inside avoid ([8061efc](https://github.com/RedTurtle/design-comuni-plone-theme/commit/8061efc84d24408a4c55adf05a960d28fd1fef7d))
+
+
+### Maintenance
+
+* preparing release 12.19.0 ([62d0203](https://github.com/RedTurtle/design-comuni-plone-theme/commit/62d02030790b37a522a397b6efd62cad900e9e1d))
+
 ## [12.18.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.0...v12.18.1) (2026-12-03)
 
 
