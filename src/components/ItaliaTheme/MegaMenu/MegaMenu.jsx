@@ -336,7 +336,7 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
                   {item.navigationRoot?.length > 1
                     ? //tante navigation root
                       item.navigationRoot.map((navRoot) =>
-                        navRoot.items?.length > 1 ? (
+                        navRoot.items?.length > 0 ? (
                           <li key={navRoot['@id']} className="menu-section">
                             <header>
                               <h3
