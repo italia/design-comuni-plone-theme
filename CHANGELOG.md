@@ -1,5 +1,12 @@
 # Changelog
 
+## [12.19.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.0...v12.19.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* megamenu navRoot with only 1 children ([1e8327d](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1e8327d6bfeb3a4d838d5968b91485e98e75d77e))
+
 ## [12.19.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.1...v12.19.0) (2026-12-10)
 
 
