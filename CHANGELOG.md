@@ -1,5 +1,12 @@
 # Changelog
 
+## [12.19.2](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.1...v12.19.2) (2026-12-11)
+
+
+### Maintenance
+
+* fix publicode ([9dc6fba](https://github.com/RedTurtle/design-comuni-plone-theme/commit/9dc6fbaae4ab395d1a15f2467fdc473a9857b31f))
+
 ## [12.19.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.0...v12.19.1) (2026-12-11)
 
 
