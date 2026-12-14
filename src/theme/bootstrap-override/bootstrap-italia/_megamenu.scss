@@ -82,7 +82,10 @@
                   background-color: rgba($link-color, 0.06);
                 }
 
-                a{display: block; line-height: 2.1rem;}
+                a {
+                  display: block;
+                  line-height: 2.1rem;
+                }
               }
 
               > ul {
@@ -97,6 +100,17 @@
                     border-bottom: none;
                   }
                 }
+              }
+            }
+
+            //questi stili servono per uniformare gli stili dei singoli link del megamenu, sia link esterni con l'icona che link interni al sito
+            a {
+              line-height: 1.5;
+              padding-top: 0.4rem;
+              padding-bottom: 0.4rem;
+
+              span {
+                display: inline;
               }
             }
           }
@@ -124,7 +138,8 @@
 
               a {
                 display: inline;
-                padding: 0 !important;
+                padding-left: 0 !important;
+                padding-right: 0 !important;
 
                 span {
                   color: $body-color;
