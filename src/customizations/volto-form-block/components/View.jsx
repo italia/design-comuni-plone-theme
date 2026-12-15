@@ -2,6 +2,7 @@
 // - added warning state to form
 // - backport for https://github.com/collective/volto-form-block/pull/122
 // - handle field errors coming from backend
+// - untouched checkboxes are sent as false, with their custom field_id
 // - validate the regular fields before running captcha.verify(), so an
 //   invalid submit never triggers a captcha check (relevant for rercaptcha,
 //   whose invisible mode runs the actual proof-of-work inside verify())
@@ -268,6 +269,15 @@ const View = ({ data, id, path }) => {
           const formattedFormData = { ...formData };
           data.subblocks.forEach((subblock) => {
             const name = getFieldName(subblock.label, subblock.id);
+            if (subblock.field_type === 'checkbox') {
+              // An untouched checkbox has no value yet: send it as false.
+              formattedFormData[name] = {
+                label: subblock.label,
+                value: false,
+                ...formattedFormData[name],
+                field_id: subblock.field_id,
+              };
+            }
             if (formattedFormData[name]?.value) {
               formattedFormData[name].field_id = subblock.field_id;
               const isAttachment =

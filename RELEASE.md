@@ -41,6 +41,12 @@
 - ...
  -->
 
+## Versione X.X.X (dd/mm/yyyy)
+
+### Fix
+
+- Nel messaggio di ringraziamento del blocco Form, i campi di tipo checkbox vengono mostrati come "Sì" o "No" invece di "true"/"false", anche quando la casella non è stata spuntata. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
 ## Versione 12.18.1 (03/12/2026)
 
 - Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_

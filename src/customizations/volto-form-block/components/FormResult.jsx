@@ -2,6 +2,7 @@
 CUSTOMIZATIONS:
 - used design-react-kit components to render form result
 - added warning message when subscription limit (if set) has been exceeded
+- boolean (checkbox) values are rendered as translated Yes/No in the custom message
 */
 import React from 'react';
 import { useIntl, defineMessages } from 'react-intl';
@@ -27,6 +28,14 @@ const messages = defineMessages({
     id: 'form_reset',
     defaultMessage: 'Clear',
   },
+  formValueYes: {
+    id: 'form_formValueYes',
+    defaultMessage: 'Yes',
+  },
+  formValueNo: {
+    id: 'form_formValueNo',
+    defaultMessage: 'No',
+  },
 });
 
 const alertTransition = {
@@ -42,12 +51,22 @@ const alertTransition = {
   unmountOnExit: true,
 };
 
+const formatValue = (value, booleanLabels) => {
+  if (typeof value === 'boolean') {
+    return value ? booleanLabels.yes : booleanLabels.no;
+  }
+  return value ?? '';
+};
+
 /* Function that replaces variables from the user customized message  */
-const replaceMessage = (text, sent_data) => {
+const replaceMessage = (text, sent_data, booleanLabels) => {
   let i = 0;
   while (i < sent_data.length) {
     let idField = getFieldName(sent_data[i].label, sent_data[i].field_id);
-    text = text.replaceAll('${' + idField + '}', sent_data[i].value ?? '');
+    text = text.replaceAll(
+      '${' + idField + '}',
+      formatValue(sent_data[i].value, booleanLabels),
+    );
     i++;
   }
   text = text.replaceAll(/\$\{[^}]*\}/gm, ''); //replace empty fields with nothing
@@ -90,6 +109,10 @@ const FormResult = ({ formState, data, resetFormState }) => {
                 __html: replaceMessage(
                   data.send_message,
                   formState.result.data,
+                  {
+                    yes: intl.formatMessage(messages.formValueYes),
+                    no: intl.formatMessage(messages.formValueNo),
+                  },
                 ),
               }}
             />
