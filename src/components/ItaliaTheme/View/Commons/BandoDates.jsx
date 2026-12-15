@@ -59,10 +59,8 @@ const BandoDates = ({ content }) => {
 
   const PointListDate = ({ date }) => {
     return (
-      <div
-        className="point-list-aside point-list-warning"
-        aria-label={date.format('DD MMMM Y')}
-      >
+      <div className="point-list-aside point-list-warning">
+        <span className="visually-hidden">{date.format('DD MMMM Y')}</span>
         <span className="point-date font-monospace" aria-hidden="true">
           {date.format('DD')}
         </span>
