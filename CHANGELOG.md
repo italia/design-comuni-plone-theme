@@ -1,5 +1,22 @@
 # Changelog
 
+## [12.19.4](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.3...v12.19.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* a11y timeline bandi ([#1247](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1247)) ([42f758a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/42f758a7fb9bc7363d28312bff08eaa611e29d3b))
+* cta block with image background btn size and color ([#1246](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1246)) ([1939d41](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1939d41ce1332dd8ffbc53ff8093f5b3fb531e36))
+* show Yes/No for checkbox fields in the form thank-you message ([#1240](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1240)) ([dfdb2ae](https://github.com/RedTurtle/design-comuni-plone-theme/commit/dfdb2ae3f9620fca989632197683576905d47f79))
+
+
+### Maintenance
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#1241](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1241)) ([d315e84](https://github.com/RedTurtle/design-comuni-plone-theme/commit/d315e8404ef39371702398373e60c5a058f2c893))
+* **deps:** bump qs from 6.15.2 to 6.17.1 ([#1232](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1232)) ([671f9e9](https://github.com/RedTurtle/design-comuni-plone-theme/commit/671f9e9396145198101bac683bf0ef9697536199))
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([#1248](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1248)) ([f2cfc19](https://github.com/RedTurtle/design-comuni-plone-theme/commit/f2cfc190ad63ae8fe0e15948f45bd7c273b1945b))
+* preparing release 12.19.4 ([0e0e842](https://github.com/RedTurtle/design-comuni-plone-theme/commit/0e0e84207929f1ef555f81752bcb502b85ebb9a9))
+
 ## [12.19.3](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.2...v12.19.3) (2026-12-14)
 
 
